@@ -1,5 +1,9 @@
 # 1. Environment setup
 
+# First of all
+
+...A lot has gone wrong here.
+
 ## Setting up the environment
 
 To run the project, a virtual environment must be created and the following packages should be installed using the the Python PIP tool. Alternatively, the project can run on the system installed Python but these modules should be installed (System wide).
