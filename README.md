@@ -1,5 +1,10 @@
 # 1. Environment setup
 
+## First of all
+
+This project was fun to build, but I was scammed. After doing so much work, there was no any formal response I got from 
+the company. It almost feels like they wanted me to do this tedious work, then take my work and run away. Trash!!!
+
 ## Setting up the environment
 
 To run the project, a virtual environment must be created and the following packages should be installed using the the Python PIP tool. Alternatively, the project can run on the system installed Python but these modules should be installed (System wide).
